@@ -20,6 +20,9 @@ const base = import.meta.env.BASE_URL;
   <meta name="description" content={description} />
   {noindex && <meta name="robots" content="noindex, nofollow" />}
   <title>{title} | Agentic Onboarding</title>
+  <meta property="og:title" content="Agentic Onboarding" />
+  <meta property="og:description" content={description} />
+  <meta property="og:image" content="https://cc-onboarding-personas.bernting.se/preview.jpg" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 </head>
 <body class="min-h-screen flex flex-col">
